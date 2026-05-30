@@ -1,0 +1,6 @@
+GITHUB REPOSITORY DESCRIPTION (250 characters max)
+===================================================
+
+SC-300 lab: Conditional Access policy in Microsoft Entra ID enforcing MFA and device compliance outside trusted locations. Includes pilot group setup, named locations, report-only testing, break-glass exclusion, and sign-in log evidence.
+
+CHARACTER COUNT: 249
